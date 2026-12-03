@@ -19,7 +19,7 @@ ingest = [
     "planetary-computer>=1.0",
     "odc-stac>=0.3",
     "rioxarray>=0.15",
-    "httpx>=0.27",
+    "httpx>=0.29.0",
 ]
 
 [dependency-groups]
